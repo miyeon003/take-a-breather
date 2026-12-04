@@ -1713,8 +1713,14 @@ export default function App() {
                     ref={iframeRef}
                     key={activeTrackConfig.videoId}
                     title={activeTrackText.title}
-                    src={`https://www.youtube.com/embed/${activeTrackConfig.videoId}?autoplay=1&enablejsapi=1&rel=0&modestbranding=1`}
+                    src={`https://www.youtube.com/embed/${activeTrackConfig.videoId}?autoplay=1&enablejsapi=1&rel=0&modestbranding=1${
+                      typeof window !== 'undefined' &&
+                      window.location.origin.startsWith('http')
+                        ? `&origin=${encodeURIComponent(window.location.origin)}`
+                        : ''
+                    }`}
                     allow="autoplay; encrypted-media"
+                    referrerPolicy="strict-origin-when-cross-origin"
                     className="w-full h-full border-0"
                   />
                 </div>
