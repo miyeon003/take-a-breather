@@ -1,0 +1,6 @@
+{
+  "name": "숨 고르기",
+  "description": "갓생과 생산성 압박에 지친 당신을 위한, 죄책감 없는 에너지 체크인과 비움의 쉼터 웹 앱",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
